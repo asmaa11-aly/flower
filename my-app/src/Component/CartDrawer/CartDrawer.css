@@ -1,0 +1,227 @@
+.drawer-overlay{
+  position:fixed;
+  inset:0;
+
+  background:rgba(0,0,0,.5);
+
+  opacity:0;
+  visibility:hidden;
+
+  transition:.3s;
+
+  z-index:999;
+}
+
+.drawer-overlay.show{
+  opacity:1;
+  visibility:visible;
+}
+
+.cart-drawer{
+  position:fixed;
+
+  top:0;
+  right:0;
+
+  width:550px;
+  max-width:100%;
+
+  height:100vh;
+
+  background:#160606;
+
+  transform:translateX(100%);
+
+  transition:.4s;
+
+  z-index:1000;
+
+  padding:35px;
+
+  overflow-y:auto;
+}
+
+.cart-drawer.open{
+  transform:translateX(0);
+}
+
+.drawer-header{
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:flex-start;
+
+  margin-bottom:30px;
+}
+
+.drawer-header h2{
+  color:white;
+
+  font-size:55px;
+
+  font-family:
+  "Cormorant Garamond",
+  serif;
+}
+
+.drawer-header p{
+  color:#b6a6a6;
+
+  letter-spacing:3px;
+}
+
+.close-drawer{
+  width:55px;
+  height:55px;
+
+  border-radius:50%;
+
+  border:1px solid
+  rgba(255,255,255,.1);
+
+  background:transparent;
+
+  color:white;
+
+  font-size:24px;
+}
+
+.empty-cart{
+  color:#bbb;
+}
+
+.cart-item{
+  display:flex;
+
+  align-items:center;
+
+  gap:20px;
+
+  padding:20px;
+
+  margin-bottom:15px;
+
+  border-radius:30px;
+
+  background:
+  rgba(255,255,255,.04);
+}
+
+.cart-item-image{
+  width:90px;
+  height:90px;
+
+  border-radius:20px;
+
+  object-fit:cover;
+}
+
+.cart-item-details{
+  flex:1;
+}
+
+.cart-item-details h4{
+  color:white;
+
+  margin-bottom:5px;
+}
+
+.cart-item-details p{
+  color:#aaa;
+
+  margin-bottom:12px;
+}
+
+.cart-qty{
+  display:flex;
+
+  align-items:center;
+
+  gap:15px;
+}
+
+.cart-qty button{
+  width:35px;
+  height:35px;
+
+  border:none;
+
+  border-radius:50%;
+
+  background:#221111;
+
+  color:white;
+
+  cursor:pointer;
+}
+
+.cart-qty span{
+  color:white;
+}
+
+.cart-item-right{
+  text-align:right;
+}
+
+.cart-item-right span{
+  color:white;
+
+  display:block;
+
+  margin-bottom:15px;
+
+  font-size:20px;
+}
+
+.cart-item-right button{
+  border:none;
+
+  background:none;
+
+  color:#999;
+
+  cursor:pointer;
+}
+
+.cart-footer{
+  margin-top:30px;
+
+  border-top:
+  1px solid
+  rgba(255,255,255,.08);
+
+  padding-top:25px;
+}
+
+.subtotal{
+  display:flex;
+
+  justify-content:space-between;
+
+  color:white;
+
+  margin-bottom:20px;
+
+  font-size:24px;
+}
+
+.checkout-btn{
+  width:100%;
+
+  height:65px;
+
+  border:none;
+
+  border-radius:50px;
+
+  background:#f2ebe6;
+
+  color:#160606;
+
+  font-size:18px;
+
+  letter-spacing:3px;
+
+  cursor:pointer;
+}

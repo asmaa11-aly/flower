@@ -1,0 +1,129 @@
+.navbar-custom{
+  position:fixed;
+  top:15px;
+  left:50%;
+  transform:translateX(-50%);
+  width:80%;
+  z-index:1000;
+ padding:10px 10px;
+ transition:all .45s ease;
+}
+.navbar-scrolled{
+
+  
+border-radius: 100px;
+  background:rgba(25,20,20,.35);
+
+  backdrop-filter:blur(20px);
+
+  -webkit-backdrop-filter:blur(20px);
+
+  border:1px solid rgba(255,255,255,.08);
+
+  box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+}
+.navbar-wrapper{
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+}
+
+.logo{
+  font-size:2rem;
+
+  color:white;
+
+  font-family:"Cormorant Garamond", serif;
+
+  font-weight:500;
+}
+
+.logo span{
+  color:#e6a3af;
+}
+
+.nav-links{
+  display:flex;
+
+  gap:50px;
+
+  list-style:none;
+
+  margin:0;
+}
+
+.nav-links a{
+  color:#d7c8c8;
+  text-decoration:none;
+ position: relative;
+  transition:.3s;
+}
+.nav-links a:hover{
+  color:white;
+}
+.nav-links a::after{
+
+  content:"";
+
+  position:absolute;
+
+  left:0;
+
+  bottom:-8px;
+
+  width:0;
+
+  height:2px;
+
+  background:#e6a3af;
+
+  transition:width .35s ease;
+}
+.nav-links a:hover::after{
+  width:100%;
+}
+
+.navbar-actions{
+  display:flex;
+
+  align-items:center;
+
+  gap:15px;
+}
+
+.theme-btn{
+  border:none;
+
+  background:none;
+
+  color:white;
+
+  font-size:1.2rem;
+}
+
+.bag-btn{
+  border:none;
+
+  background:white;
+
+  padding:12px 24px;
+
+  border-radius:40px;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  font-weight:500;
+}
+
+.bag-btn:hover{
+  transform:translateY(-3px);
+
+  transition:.3s;
+}

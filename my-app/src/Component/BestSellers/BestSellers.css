@@ -1,0 +1,77 @@
+.best-section{
+  padding:120px 0;
+  background:#1b0909;
+}
+
+.best-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  margin-bottom:60px;
+}
+
+.best-header p{
+  color:#d48b9a;
+  letter-spacing:4px;
+  margin-bottom:15px;
+}
+
+.best-header h2{
+  font-size:72px;
+  color:#f4ebe6;
+  max-width:700px;
+  font-family:
+  "Cormorant Garamond",
+  serif;
+}
+
+.slider-arrows{
+  display:flex;
+  gap:15px;
+}
+
+.slider-arrows button{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.1);
+  background:transparent;
+  color:white;
+  font-size:22px;
+  cursor:pointer;
+}
+
+.slider-wrapper{
+  overflow:hidden;
+}
+
+.slider-track{
+  display:flex;
+  gap:25px;
+  transition:.6s ease;
+}
+
+.best-card{
+  min-width:295px;
+}
+
+.best-card img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+  border-radius:30px;
+}
+
+.best-card h4{
+  margin-top:20px;
+  color:white;
+  font-size:28px;
+  font-family:
+  "Cormorant Garamond",
+  serif;
+}
+
+.best-card span{
+  color:#d48b9a;
+  font-size:18px;
+}

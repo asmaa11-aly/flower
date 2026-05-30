@@ -1,0 +1,151 @@
+.categories-section{
+  padding:120px 0;
+  background:oklch(24% .015 60);
+}
+
+.categories-subtitle{
+  color:#d48b9a;
+  letter-spacing:5px;
+  font-size:13px;
+  margin-bottom:30px;
+}
+
+.categories-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  margin-bottom:80px;
+}
+
+.categories-header h2{
+  font-size:70px;
+  line-height:1.05;
+  color:#f4ebe6;
+  font-family:"Cormorant Garamond", serif;
+  max-width:1100px;
+}
+
+.categories-header span{
+  display:block;
+  color:#d48b9a;
+  font-style:italic;
+}
+
+.categories-header a{
+  color:white;
+  text-decoration:none;
+  font-size:22px;
+  transition:.3s;
+}
+
+.categories-header a:hover{
+  color:#d48b9a;
+}
+
+.categories-list{
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.category-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:28px 20px;
+
+  border-top:1px solid rgba(255,255,255,.08);
+
+  cursor:pointer;
+
+  transition:.4s;
+}
+
+.category-left{
+  display:flex;
+  align-items:center;
+  gap:30px;
+}
+
+.category-left span{
+  color:#a58e8e;
+  min-width:40px;
+}
+
+.category-left h3{
+  font-size:50px;
+  color:#f4ebe6;
+  font-family:"Cormorant Garamond", serif;
+  margin:0;
+}
+
+.category-right{
+  display:flex;
+  align-items:center;
+  gap:30px;
+}
+
+.category-right p{
+  color:#b9a7a7;
+  margin:0;
+  font-size:24px;
+}
+
+.category-right button{
+  width:55px;
+  height:55px;
+
+  border-radius:50%;
+
+  border:1px solid rgba(255,255,255,.1);
+
+  background:transparent;
+
+  color:white;
+
+  font-size:22px;
+
+  cursor:pointer;
+
+  transition:.4s;
+}
+
+.category-left h3,
+.category-left span,
+.category-right p,
+.category-right button{
+  transition:.4s;
+}
+
+/* Hover */
+
+.category-row:hover{
+  background:#ece7e2;
+
+  border-radius:40px;
+
+  padding-left:40px;
+
+  padding-right:30px;
+}
+
+.category-row:hover h3{
+  color:#1a0d0d;
+}
+
+.category-row:hover p{
+  color:#1a0d0d;
+}
+
+.category-row:hover span{
+  color:#5f5555;
+}
+
+.category-row:hover .category-right button{
+  background:#1a0d0d;
+
+  color:white;
+
+  border-color:#1a0d0d;
+
+  transform:rotate(-45deg) scale(1.08);
+}
